@@ -1,0 +1,6 @@
+{
+  "name": "Between Heaven and Hell",
+  "description": "Un juego de minería 2D desarrollado con Vibe Coding, donde excavas las profundidades de un planeta misterioso.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,57 @@
+2869:      ctx.save();
+--
+2925:          ctx.save();
+--
+3099:                ctx.save();
+--
+3206:                  ctx.save();
+--
+3312:        ctx.save();
+--
+3365:        ctx.save();
+--
+3428:            ctx.save();
+--
+3483:      ctx.save();
+--
+3532:        ctx.save();
+--
+3547:        ctx.save();
+--
+3563:      ctx.save();
+--
+3597:      ctx.save();
+--
+3635:      ctx.save();
+--
+3716:          ctx.save();
+--
+3773:          ctx.save();
+--
+3777:          ctx.save(); // Guardar el estado de dirección visual
+--
+3820:               ctx.save();
+--
+3884:             ctx.save();
+--
+3918:            ctx.save();
+--
+3934:      ctx.save();
+--
+3943:             ctx.save();
+--
+4012:        ctx.save();
+--
+4026:        ctx.save();
+--
+4043:        ctx.save();
+--
+4203:      ctx.save();
+--
+4227:        ctx.save();
+--
+4355:        ctx.save();
+--
+4383:          ctx.save();
+--
+4447:      ctx.save();

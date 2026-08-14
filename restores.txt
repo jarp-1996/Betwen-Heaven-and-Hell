@@ -1,0 +1,59 @@
+2936:          ctx.restore();
+--
+3112:                if (needsClip) ctx.restore();
+--
+3252:                  ctx.restore();
+--
+3258:              ctx.restore();
+--
+3438:            ctx.restore();
+--
+3479:        ctx.restore();
+--
+3544:        ctx.restore();
+--
+3559:        ctx.restore();
+--
+3608:      ctx.restore(); // Termina clip de rayas
+--
+3663:      ctx.restore();
+--
+3723:          ctx.restore();
+--
+3755:      ctx.restore();
+--
+3759:      ctx.restore(); // Restaurar scale y traslación del cuerpo
+--
+3761:      ctx.restore(); // Restaurar traslación global a la posición del jugador
+--
+3827:               ctx.restore();
+--
+3895:             ctx.restore();
+--
+3898:          ctx.restore(); // end isFacingRight scale & translation
+--
+3926:            ctx.restore();
+--
+3929:          ctx.restore(); // end general state save
+--
+3963:             ctx.restore();
+--
+3966:      ctx.restore();
+--
+4019:        ctx.restore();
+--
+4039:        ctx.restore();
+--
+4127:        ctx.restore();
+--
+4130:      ctx.restore();
+--
+4239:        ctx.restore();
+--
+4401:          ctx.restore();
+--
+4442:        ctx.restore();
+--
+4444:      ctx.restore();
+--
+4547:      ctx.restore();
